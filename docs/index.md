@@ -1,25 +1,26 @@
-# Bienvenue !
+# Projet de recherche : Évaluation et valorisation des actifs immatériels ouverts
 
-## objet de la charte
+## 1 - Contexte 
 
-Cette charte a vocation à donner confiance aux différents acteurs (administrations, entreprises, associations et collectifs citoyens) qui souhaitent initier des démarches de participation mobilisant des outils numériques.
+L’évaluation et la valorisation des actifs ouverts est un sujet peu abordé jusqu’à présent ou faisant état de travaux de recherche disparates non-spécifiques alors que les modèles d’innovation ouverte se développent et que les méthodologies d’évaluation des actifs actuellement utilisées ne sont pas adaptées à leurs spécificités. En effet, ces méthodologies reposent sur l’exploitation d’un monopole au profit d’un titulaire de droits. La valeur entretient alors un lien étroit avec la notion d’exclusivité et de contrôle de diffusion de la technologie. A l’inverse, les ressources au sein des modèles ouverts sont partagées et ont vocation à être le plus largement possible diffusées et utilisées. En conséquence, la valeur des actifs présents ne repose pas sur les mêmes indicateurs – bien qu’il conviendra de s’en inspirer. 
 
-##Contexte
+## 2 - Présentation du projet
 
-Initiée par un collectif citoyen en 2016 et collectivement rédigée avec des acteurs du secteur public et du secteur privé, cette Charte a accompagné l’adoption croissante du numérique par les acteurs publics souhaitant co-construire leur action. Elle répond aujourd’hui à l’usage généralisé de cette pratique, y compris dans le secteur privé.
+Ce projet consiste à élaborer une méthodologie d’évaluation des actifs ouverts c’est-à-dire des logiciels et des données ayant été placés sous une licence garantissant une liberté d’accès, de modification et de distribution. En d’autres termes, il s’agit de mesurer les actifs dans le cadre des projets Open Source et Open Data. 
 
-## Présentation de la structure de la charte
+Cette méthodologie a vocation à être utilisée par : 
+    • les organisations qui choisissent d’ouvrir un projet et celles qui décident d’utiliser des ressources ouvertes tierces ; 
+    • les organisations qui fonctionnent déjà dans une logique d’ouverture en ayant recours à l’Open Source et à l’Open Data, et celles qui n’ont pas encore franchi le pas. 
 
-La Charte est composée d’un préambule et de quatres sections visant à retranscrire des idées forces  : Collaboration, Participation, Transparence et Engagements. Texte de référence pour toute entité souhaitant entamer une démarche de participation appuyée sur le numérique, elle fixe un certain nombre d’engagements qui sont tout autant de principes, de valeurs et d’éléments méthodologiques.
+## 3 - Les enjeux 
 
-## Présentation de la consultation
+Les enjeux sont multiples : 
+    • confirmer scientifiquement la valeur des projets Open Source et Open Data ; 
+    • rassurer les acteurs n’étant pas entrés dans cette démarche ; 
+    • véhiculer une confiance accrue à l’égard de ces modèles ; 
+    • valoriser au mieux ces projets ; 
+    • ajuster ou définir des modèles économiques adaptés. 
+A notre sens, cette méthodologie permettra à terme de stimuler la diffusion des modèles Open Source et Open Data. 
 
-Les associations Code for France et Open Law* le droit ouvert ont choisi de soumettre le texte rédigé à consultation grâce à l’outil decidim. Cette démarche sert d’une part, à enrichir les contributions et les avis déjà apportés, à visibiliser l’initiative, et d’autre part à permettre aux acteurs intéressés de saisir du texte et de le modeler selon leurs besoins et leurs aspirations. Il s’agit de créer une véritable dynamique participative et de fédérer des acteurs très divers autour de standards communément partagés. 
+De plus, il y a actuellement une forte demande de la part tant des acteurs privés que publics au regard notamment du contexte législatif actuel (exemple : la Loi pour une République numérique du 6 octobre 2016 a élargi les obligations en matière d’Open Data à charge des administrations). 
 
-Lien d’accès de la démarche : à venir
-
-## Suite du programme et calendrier
-
-La consultation sera ouverte à partir du 27 février 2020, jusqu’à la fin du mois de mai. Une table ronde réunissant des acteurs intéressés par la question de participation citoyenne se déroulera au sein des locaux d’Open Law* le droit ouvert se déroulera le jour du lancement et plusieurs moments de rencontres physiques seront prévus lors des mois de consultation. 
-
-Pour en savoir plus… 
