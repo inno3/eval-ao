@@ -1,4 +1,4 @@
-## RESSOURCES UTILES 
-* Commision national du débat public : https://www.debatpublic.fr/ 
-* Rapport du COPEIA : http://www.gouvernement.fr/sites/default/files/contenu/piece-jointe/2018/03/coepia_guide_consultations_janvier2018.pdf
-* Rapport CNIL : https://www.cnil.fr/fr/civic-tech-donnees-et-demos-une-exploration-des-interactions-entre-democratie-et-technologies 
+# Ressources
+
+* [Le Livre Blanc](https://inno3.fr/sites/default/files/2017-07/Livre%20blanc-evaluation-et-valorisation-des-actifs-immateriels-ouverts.pdf.)
+* [Slides de présentation](https://www.slideshare.net/Inno_3/innovent-valorisation-des-actifs-immatriels-ouverts-prsentation-de-robert-viseur) 
